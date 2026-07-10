@@ -1,0 +1,34 @@
+# Python Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python caching & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.ipynb_checkpoints/
+
+# IDE configurations
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Output / Test artifacts
+output_test.jpg
+sample.jpg
+
+# PyTorch checkpoints (only commit final ONNX models if not using Git LFS)
+*.pt
+
+# Optional: Ignore large ONNX models if you are using external storage / download scripts
+# (Uncomment the lines below if you don't want to commit 100MB+ models directly to git)
+# *.onnx
+# *.onnx.data
